@@ -1,0 +1,76 @@
+2025-03-31 23:34:47,780 - document_processor - INFO - Loaded English NLP model
+2025-03-31 23:34:47,781 - document_processor - INFO - Document processor initialized
+2025-03-31 23:34:47,782 - document_processor - INFO - Document verification system initialized
+2025-03-31 23:34:47,785 - document_processor - INFO - Created HTML templates for web interface
+2025-03-31 23:34:47,785 - document_processor - INFO - API server initialized
+2025-03-31 23:34:47,786 - document_processor - INFO - Starting API server on port 5000
+2025-03-31 23:34:49,343 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.101:5000
+2025-03-31 23:34:49,344 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-03-31 23:34:49,348 - werkzeug - INFO -  * Restarting with stat
+2025-03-31 23:35:06,763 - document_processor - INFO - Loaded English NLP model
+2025-03-31 23:35:06,763 - document_processor - INFO - Document processor initialized
+2025-03-31 23:35:06,764 - document_processor - INFO - Document verification system initialized
+2025-03-31 23:35:06,771 - document_processor - INFO - Created HTML templates for web interface
+2025-03-31 23:35:06,772 - document_processor - INFO - API server initialized
+2025-03-31 23:35:06,773 - document_processor - INFO - Starting API server on port 5000
+2025-03-31 23:35:06,793 - werkzeug - WARNING -  * Debugger is active!
+2025-03-31 23:35:06,817 - werkzeug - INFO -  * Debugger PIN: 905-969-303
+2025-03-31 23:35:32,689 - werkzeug - INFO - 127.0.0.1 - - [31/Mar/2025 23:35:32] "GET / HTTP/1.1" 200 -
+2025-03-31 23:35:32,878 - werkzeug - INFO - 127.0.0.1 - - [31/Mar/2025 23:35:32] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-31 23:36:24,730 - document_processor - INFO - Processing educational document: uploads\Likith_sai_resume.pdf
+2025-03-31 23:36:24,874 - document_processor - INFO - Extracted text from PDF in 0.14 seconds
+2025-03-31 23:36:26,899 - document_processor - INFO - Total processing time for uploads\Likith_sai_resume.pdf: 2.17 seconds
+2025-03-31 23:36:26,903 - document_processor - INFO - Application verification report generated: reports\application_verification_20250331_233626.html
+2025-03-31 23:36:26,905 - werkzeug - INFO - 127.0.0.1 - - [31/Mar/2025 23:36:26] "POST /api/verify HTTP/1.1" 200 -
+2025-03-31 23:36:31,086 - werkzeug - INFO - 127.0.0.1 - - [31/Mar/2025 23:36:31] "GET /reports/application_verification_20250331_233626.html HTTP/1.1" 200 -
+2025-03-31 23:43:24,564 - werkzeug - INFO -  * Detected change in 'C:\\Users\\likit\\OneDrive\\New folder (2)\\Desktop\\SIH\\New folder\\Document verification app\\a.py', reloading
+2025-03-31 23:43:27,346 - werkzeug - INFO -  * Restarting with stat
+2025-04-01 00:05:39,831 - document_processor - INFO - Loaded English NLP model
+2025-04-01 00:05:39,832 - document_processor - INFO - Document processor initialized
+2025-04-01 00:05:39,833 - document_processor - INFO - Document verification system initialized
+2025-04-01 00:05:39,836 - document_processor - INFO - Created HTML templates for web interface
+2025-04-01 00:05:39,836 - document_processor - INFO - API server initialized
+2025-04-01 00:05:39,837 - document_processor - INFO - Starting API server on port 5000
+2025-04-01 00:05:41,366 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.101:5000
+2025-04-01 00:05:41,367 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-04-01 00:05:41,373 - werkzeug - INFO -  * Restarting with stat
+2025-04-01 00:06:01,429 - document_processor - INFO - Loaded English NLP model
+2025-04-01 00:06:01,430 - document_processor - INFO - Document processor initialized
+2025-04-01 00:06:01,431 - document_processor - INFO - Document verification system initialized
+2025-04-01 00:06:01,436 - document_processor - INFO - Created HTML templates for web interface
+2025-04-01 00:06:01,438 - document_processor - INFO - API server initialized
+2025-04-01 00:06:01,440 - document_processor - INFO - Starting API server on port 5000
+2025-04-01 00:06:01,465 - werkzeug - WARNING -  * Debugger is active!
+2025-04-01 00:06:01,484 - werkzeug - INFO -  * Debugger PIN: 905-969-303
+2025-04-01 00:06:02,286 - werkzeug - INFO - 127.0.0.1 - - [01/Apr/2025 00:06:02] "GET / HTTP/1.1" 200 -
+2025-04-01 00:06:41,613 - document_processor - INFO - Processing educational document: uploads\Likith_sai_Resume1.pdf
+2025-04-01 00:06:41,792 - document_processor - INFO - Extracted text from PDF in 0.18 seconds
+2025-04-01 00:06:42,721 - document_processor - INFO - Total processing time for uploads\Likith_sai_Resume1.pdf: 1.11 seconds
+2025-04-01 00:06:42,724 - document_processor - INFO - Application verification report generated: reports\application_verification_20250401_000642.html
+2025-04-01 00:06:42,726 - werkzeug - INFO - 127.0.0.1 - - [01/Apr/2025 00:06:42] "POST /api/verify HTTP/1.1" 200 -
+2025-04-01 00:06:45,777 - werkzeug - INFO - 127.0.0.1 - - [01/Apr/2025 00:06:45] "GET /reports/application_verification_20250401_000642.html HTTP/1.1" 200 -
+2025-04-01 00:08:05,044 - werkzeug - INFO -  * Detected change in 'C:\\Users\\likit\\OneDrive\\New folder (2)\\Desktop\\SIH\\New folder\\Document verification app\\a.py', reloading
+2025-04-01 00:40:46,356 - document_processor - INFO - Document processor initialized
+2025-04-01 00:40:46,362 - document_processor - INFO - Starting server on port 5000
+2025-04-01 00:40:47,868 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.101:5000
+2025-04-01 00:40:47,869 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-04-01 00:40:50,635 - werkzeug - INFO - 127.0.0.1 - - [01/Apr/2025 00:40:50] "GET / HTTP/1.1" 200 -
+2025-04-01 00:40:50,785 - werkzeug - INFO - 127.0.0.1 - - [01/Apr/2025 00:40:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-04-01 00:41:07,649 - document_processor - INFO - Extracted text from PDF in 0.06 seconds
+2025-04-01 00:41:09,018 - document_processor - ERROR - Verification error: 'DocumentProcessor' object has no attribute 'verify_application_data'
+2025-04-01 00:41:09,019 - werkzeug - INFO - 127.0.0.1 - - [01/Apr/2025 00:41:09] "POST /api/verify HTTP/1.1" 200 -
+2025-04-01 00:46:10,205 - document_processor - INFO - Loaded English NLP model
+2025-04-01 00:46:10,206 - document_processor - INFO - Document processor initialized
+2025-04-01 00:46:10,206 - document_processor - INFO - Document verification system initialized
+2025-04-01 00:49:43,093 - document_processor - INFO - Loaded English NLP model
+2025-04-01 00:49:43,095 - document_processor - INFO - Document processor initialized
+2025-04-01 00:49:43,095 - document_processor - INFO - Document verification system initialized
